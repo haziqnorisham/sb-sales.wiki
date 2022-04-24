@@ -45,7 +45,7 @@
 
 6. Installation Complete!
 
-### useful commands
+### Useful commands
 
 * Stop the container.
 
