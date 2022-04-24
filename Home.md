@@ -38,3 +38,7 @@
 `docker image ls`
 
 ![image successfully created](https://i.ibb.co/k5c8Vdw/Capture.png)
+
+5. Start a new container using the image.
+
+`docker run -dit -p 3000:80 --name sb-sales-container sb-sales-image`
