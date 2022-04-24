@@ -1,4 +1,4 @@
-### Deploying to ubuntu server 20.04 (python 3.8.10)
+## Deploying to ubuntu server 20.04 (python 3.8.10)
 1. Clone the repo.
 
 `git clone https://github.com/haziqnorisham/sb-sales.git`
@@ -10,3 +10,11 @@
 3. Start the server.
 
 `python3 server.py`
+
+## Deploying using Docker.
+
+1. Install Docker. (see https://docs.docker.com/engine/install/)
+
+2. Install Docker-Compose. (see https://docs.docker.com/compose/install/)
+
+3. Install NGINX Proxy Manager. (see https://nginxproxymanager.com/guide/)
