@@ -11,7 +11,7 @@
 
 `python3 server.py`
 
-## Deploying using Docker.
+## Deploying using Docker (Prefered)
 ### Prerequisite
 1. Install Docker. (see https://docs.docker.com/engine/install/)
 
