@@ -32,3 +32,9 @@
 3. Create a docker image from the Dockerfile.
 
 `docker build -t sb-sales-image .`
+
+4. Check that the image is successfully created.
+
+`docker image ls`
+
+![image successfully created](https://i.ibb.co/k5c8Vdw/Capture.png)
