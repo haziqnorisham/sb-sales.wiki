@@ -41,4 +41,4 @@
 
 5. Start a new container using the image.
 
-`docker run -dit -p 3000:80 --name sb-sales-container sb-sales-image`
+`docker run -dit --expose 8080 -p 8080:80 -v ~/sb-sales:/flask_app -it --name sb-sales-container sb-sales-image`
