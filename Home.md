@@ -18,3 +18,5 @@
 2. Install Docker-Compose. (see https://docs.docker.com/compose/install/)
 
 3. Install NGINX Proxy Manager. (see https://nginxproxymanager.com/guide/)
+
+### Creating docker image
