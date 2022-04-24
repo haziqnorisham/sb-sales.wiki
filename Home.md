@@ -20,3 +20,15 @@
 3. Install NGINX Proxy Manager. (see https://nginxproxymanager.com/guide/)
 
 ### Creating docker image
+
+1. Clone the repo.
+
+`git clone https://github.com/haziqnorisham/sb-sales.git`
+
+2. Navigate into the repo.
+
+`cd sb-sales`
+
+3. Create a docker image from the Dockerfile.
+
+`docker build -t sb-sales-image .`
