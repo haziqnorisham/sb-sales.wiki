@@ -42,3 +42,23 @@
 5. Start a new container using the image.
 
 `docker run -dit --expose 8080 -p 8080:80 -v ~/sb-sales:/flask_app -it --name sb-sales-container sb-sales-image`
+
+6. Installation Complete!
+
+### useful commands
+
+* Stop the container.
+
+`docker stop sb-sales-container`
+
+* Start the container.
+
+`docker start sb-sales-container`
+
+* Restart the container.
+
+`docker restart sb-sales-container`
+
+* See all container details.
+
+`docker ps -a`
