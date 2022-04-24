@@ -12,7 +12,7 @@
 `python3 server.py`
 
 ## Deploying using Docker.
-
+### Prerequisite
 1. Install Docker. (see https://docs.docker.com/engine/install/)
 
 2. Install Docker-Compose. (see https://docs.docker.com/compose/install/)
